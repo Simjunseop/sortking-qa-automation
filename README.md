@@ -1,4 +1,3 @@
-
 # SORTKING QA Automation
 
 뒤집어! 정렬왕을 대상으로 제작한 게임 QA 자동화 프로젝트
