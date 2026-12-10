@@ -1,2 +1,12 @@
-# Created by pytest automatically.
-*
+__pycache__/
+.pytest_cache/
+.venv/
+.vscode/
+build/
+dist/
+backup/
+test_results/
+*.pyc
+*.spec
+python_path.txt
+update_sortking_*.py
